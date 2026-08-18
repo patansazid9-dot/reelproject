@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">The Algorithm Knows You Too Well</string>
+    <string name="app_subtitle">Turn your scrolling habits into smarter technology recommendations.</string>
+    <string name="demo_mode_badge">DEMO INTELLIGENCE MODE</string>
+    <string name="run_ai_analysis">Run AI Analysis</string>
+    <string name="semantic_interest_map">SEMANTIC INTEREST MAP</string>
+    <string name="primary_interest_header">Software Engineering / Technology</string>
+    <string name="student_interaction_history">STUDENT INTERACTION HISTORY</string>
+    <string name="video_unavailable">Video Unavailable</string>
+    <string name="unable_to_load_video">Unable to load this video.</string>
+    <string name="retry">Retry</string>
+    <string name="your_technology_profile">Your Technology Profile</string>
+    <string name="recommended_for_you">RECOMMENDED FOR YOU</string>
+    <string name="why_not_this">WHY NOT THIS? (ANTI-HYPE)</string>
+    <string name="interest_evolution">INTEREST EVOLUTION TIMELINE</string>
+</resources>
